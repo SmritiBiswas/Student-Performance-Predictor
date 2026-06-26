@@ -99,18 +99,6 @@ section[data-testid="stSidebar"] {
 </style>
 """, unsafe_allow_html=True)
 
-# Sidebar
-st.sidebar.title("🎯 Project Overview")
-
-st.sidebar.success("""
-AI-Powered Student Performance Predictor
-
-✅ Random Forest Model
-✅ 91% R² Accuracy
-✅ Streamlit Dashboard
-✅ Personalized Recommendations
-""")
-
 # Title
 st.markdown("""
 <h1>🎓 Student Performance Predictor</h1>
